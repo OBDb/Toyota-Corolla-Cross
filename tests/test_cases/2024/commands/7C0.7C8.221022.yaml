@@ -10,8 +10,8 @@ test_cases:
     CCROSS_FUEL_LEVEL: 33.31
   response: 7C8056210220D03
 - expected_values:
-    CCROSS_FUEL_LEVEL: 42.56
-  response: 7C80562102210A0
+    CCROSS_FUEL_LEVEL: 43.66
+  response: 7C805621022110E
 - expected_values:
     CCROSS_FUEL_LEVEL: null
   response: 7C805621022FFFF
